@@ -1,0 +1,13 @@
+{
+  "name": "quick-note-taker",
+  "version": "1.0.0",
+  "description": "A simple note taking application with pinning and categories",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^41.0.3"
+  }
+}
